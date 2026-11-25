@@ -1,0 +1,107 @@
+:root {
+	color-scheme: light;
+	--page: #f6b8b2;
+	--ink: #5c111c;
+	--accent: #8c1020;
+	--line: rgba(92, 17, 28, 0.2);
+}
+
+* {
+	box-sizing: border-box;
+}
+
+html,
+body {
+	min-height: 100%;
+	margin: 0;
+}
+
+body {
+	background: var(--page);
+	color: var(--ink);
+	font-family: "DM Serif Display", Georgia, serif;
+}
+
+.page {
+	display: flex;
+	min-height: 100vh;
+	flex-direction: column;
+	padding: 0 7.5%;
+}
+
+.site-header {
+	display: flex;
+	min-height: 78px;
+	align-items: center;
+	border-bottom: 1px solid var(--line);
+}
+
+.brand {
+	color: var(--ink);
+	font-family: "DM Serif Display", Georgia, serif;
+	font-size: 1.8rem;
+	text-decoration: none;
+}
+
+.main-content {
+	display: grid;
+	flex: 1;
+	place-items: center;
+	padding: 48px 0;
+	text-align: center;
+}
+
+.main-content h1 {
+	max-width: 14ch;
+	margin: 0;
+	color: var(--ink);
+	font-size: 3.6rem;
+	font-weight: 400;
+	line-height: 1.05;
+}
+
+.site-footer {
+	display: flex;
+	min-height: 68px;
+	align-items: center;
+	border-top: 1px solid var(--line);
+}
+
+.site-footer a {
+	color: var(--accent);
+	font-family: "DM Serif Display", Georgia, serif;
+	font-size: 0.9rem;
+	text-decoration: none;
+}
+
+.brand:hover,
+.site-footer a:hover {
+	text-decoration: underline;
+	text-underline-offset: 4px;
+}
+
+.brand:focus-visible,
+.site-footer a:focus-visible {
+	border-radius: 2px;
+	outline: 2px solid var(--accent);
+	outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+	.page {
+		padding-right: 6%;
+		padding-left: 6%;
+	}
+
+	.site-header {
+		min-height: 68px;
+	}
+
+	.site-footer {
+		min-height: 60px;
+	}
+
+	.main-content h1 {
+		font-size: 2.5rem;
+	}
+}
